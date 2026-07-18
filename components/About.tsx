@@ -1,5 +1,6 @@
 "use client";
-
+import profile from "../assets/profile.jpg";
+import Image from 'next/image';
 export default function About() {
   const timeline = [
     { date: "2026", role: "B.S. Computer Engineering", org: "University of San Carlos · Cebu, PH", current: true },
@@ -23,34 +24,44 @@ export default function About() {
       {/* Left */}
       <div
         className="flex flex-col justify-between border-r"
-        style={{ padding: "56px", borderColor: "var(--color-border)" }}
+        style={{ padding: "52px", borderColor: "var(--color-border)" }}
       >
-        <div>
+        <div className="flex flex-row gap-6">
           <div
-            className="rounded-full flex items-center justify-center text-4xl mb-6 border"
-            style={{
-              width: 88, height: 88,
-              background: "var(--color-bg-card)",
-              borderColor: "var(--color-border)",
-            }}
+            className="rounded-full overflow-hidden shrink-0"
+            style={{ width: 132, height: 132, borderColor: "var(--color-border)", aspectRatio: "1 / 1" }} 
           >
-            👨‍💻
+            <Image
+              src={profile}
+              alt="Profile Picture"
+              quality={100}
+              placeholder="blur"
+              className="rounded-full object-cover"
+              style={{
+                width: "180%",
+                height: "180%",
+                objectPosition: "center 30%",
+                marginTop: "-15%",
+              }}
+            />
           </div>
-          <div
-            className="text-2xl font-semibold tracking-tight mb-1"
-            style={{ fontFamily: "var(--font-display)" }}
-          >
-            Piolo Pascual E. Besinga
-          </div>
-          <div
-            className="text-xs tracking-wider"
-            style={{ fontFamily: "var(--font-mono)", color: "var(--color-accent)" }}
-          >
-            // Computer Engineer · ML &amp; CV · Web Developer
+          <div className="flex flex-col gap-1 mt-7">
+            <div
+              className="text-2xl font-semibold tracking-tight mb-1"
+              style={{ fontFamily: "var(--font-display)" }}
+            >
+              Piolo Pascual E. Besinga
+            </div>
+            <div
+              className="text-xs tracking-wider"
+              style={{ fontFamily: "var(--font-mono)", color: "var(--color-accent)" }}
+            >
+              // Computer Engineer · ML &amp; CV · Web Developer
+            </div>
           </div>
         </div>
 
-        <div className="flex flex-col gap-2 mt-8">
+        <div className="flex flex-col gap-2">
           {links.map(({ icon, label, href }) => (
             <a
               key={label}

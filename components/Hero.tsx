@@ -70,6 +70,8 @@ export default function Hero() {
           </a>
           <a
             href="/Piolo-Pascual-E.-Besinga-Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 text-sm rounded-sm border transition-all duration-200"
             style={{ borderColor: "var(--color-border)", color: "var(--color-muted)" }}
             onMouseEnter={(e) => {

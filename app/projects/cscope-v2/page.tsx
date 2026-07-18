@@ -88,7 +88,7 @@ export default function CScopeV2() {
                 body: `The system was evaluated by the Biology Department of the University of San Carlos — the primary end-user under the SEA-MaP / ASEAN regional microplastics monitoring program. Feedback was collected through researcher interviews and incorporated into subsequent iterations. The final system was packaged as a standalone Windows executable (PolyVision) distributed via GitHub, with a comprehensive user guide enabling non-technical researchers to operate and retrain the system independently.`,
               },
               {
-                heading: "What I'd Do Differently",
+                heading: "What We'd Do Differently",
                 body: `The retraining pipeline was validated against legacy V1 field data rather than new V2 field data — because V2 had not yet been deployed long enough to generate a new dataset. This means real-world generalization beyond the test set is still unproven. GPU acceleration (CUDA/ROCm) would also substantially improve training time; the current pipeline runs CPU-only to match the constrained hardware typical of research labs. Future iterations should also explore newer object detection architectures beyond Faster R-CNN and consider integrating small language models for multimodal classification support.`,
               },
             ].map(({ heading, body }) => (

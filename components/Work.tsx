@@ -72,7 +72,7 @@ const filters = [
 
 export default function Work() {
   const [active, setActive] = useState("all");
-  const [collapsibleSection, setCollapsibleSection] = useState<string | null>(null);
+  const [collapsibleSection, setCollapsibleSection] = useState<string | null>("web-projects");
 
   const visible = projects.filter(
     (p) => active === "all" || p.tags.includes(active)

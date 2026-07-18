@@ -33,6 +33,8 @@ export default function Footer() {
           <a
             key={label}
             href={href}
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-sm transition-colors duration-200"
             style={{ color: "var(--color-muted)" }}
             onMouseEnter={(e) => (e.currentTarget.style.color = "var(--color-accent)")}
